@@ -325,7 +325,7 @@ const projectsData = {
     defaultImage: "./assets/images/Projects/TEDx/1-hero.png",
     images: ["./assets/images/Projects/TEDx/1-hero.png"],
     tags: ["ASP.NET Core", "Clean Architecture", "CQRS / MediatR", "JWT", "Paymob", "SQL Server", "GitHub Actions"],
-    liveLink: "#",
+    liveLink: "https://tedx-alkawmia.vercel.app/",
     githubLink: "#"
   },
   "planora": {
