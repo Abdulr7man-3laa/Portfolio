@@ -36,17 +36,17 @@
   --light-gray: hsl(210, 8%, 74%);
   --light-gray-70: hsla(210, 8%, 74%, 0.65);
   --bittersweet-shimmer: hsl(0, 43%, 51%);
-  --bg-color: #0c0c0c;
-  --surface-color: #101010;
-  --primary-color: #1ab9e8;
+  --bg-color: #151617;
+  --surface-color: #1b1c1d;
+  --primary-color: #36B5F2;
   --text-color: #c4ccd6;
-  --border-color: #1c1c1c;
-  --border-color-active: #1ab9e8;
+  --border-color: #2a2b2d;
+  --border-color-active: #36B5F2;
 
   /* font-family */
   --ff-poppins: 'Geist', sans-serif;
   --ff-main: 'Geist', sans-serif;
-  --ff-heading: 'Outfit', sans-serif;
+  --ff-heading: 'Schibsted Grotesk', 'Outfit', sans-serif;
   --ff-body: 'Geist', sans-serif;
   --font-geist-mono: 'Geist Mono', monospace;
 
@@ -638,7 +638,7 @@ body.light-theme .navbar {
 
 .navbar-link.active::after {
   transform: translateX(-50%) scaleX(1);
-  box-shadow: 0 2px 8px rgba(26, 185, 232, 0.32);
+  box-shadow: 0 2px 8px rgba(54, 181, 242, 0.32);
 }
 
 
@@ -2352,7 +2352,7 @@ article.active .stagger-reveal {
 .skill-icons img:hover {
   transform: translateY(-4px) scale(1.06);
   border-color: var(--orange-yellow-crayola);
-  box-shadow: 0 8px 24px rgba(26, 185, 232, 0.09);
+  box-shadow: 0 8px 24px rgba(54, 181, 242, 0.09);
 }
 
 
@@ -2463,8 +2463,8 @@ article.active .stagger-reveal {
 
 .pf-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(26, 185, 232, 0.2);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(26, 185, 232, 0.1);
+  border-color: rgba(54, 181, 242, 0.2);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(54, 181, 242, 0.1);
 }
 
 /* ── Card: Image ── */
@@ -2529,8 +2529,8 @@ article.active .stagger-reveal {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(26, 185, 232, 0.15);
-  border: 1px solid rgba(26, 185, 232, 0.3);
+  background: rgba(54, 181, 242, 0.15);
+  border: 1px solid rgba(54, 181, 242, 0.3);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   padding: 10px 20px;
@@ -2659,8 +2659,8 @@ article.active .stagger-reveal {
 }
 
 .pf-card:hover .pf-tags span {
-  background: rgba(26, 185, 232, 0.07);
-  border-color: rgba(26, 185, 232, 0.18);
+  background: rgba(54, 181, 242, 0.07);
+  border-color: rgba(54, 181, 242, 0.18);
   color: var(--primary-color);
 }
 
@@ -4022,6 +4022,11 @@ body.light-theme .ref-row-num {
   color: #fff;
 }
 
+/* ── TEDx: black hero art blends with a black stage; contain keeps the logo uncropped ── */
+[data-project-id="tedx"] .pf-card__img { background: #000; }
+.pf-modal__slider[data-project="tedx"] { background: #000; }
+.pf-modal__slider[data-project="tedx"] .pf-modal__slide-img { object-fit: contain; }
+
 /* ── Ball Breaker modal: contain game screenshots on dark background ── */
 .pf-modal__slider[data-project="ballbreaker"] {
   background: #0d0d12;
@@ -4054,8 +4059,8 @@ body.light-theme .ref-row-num {
 }
 
 .pf-slider__btn:hover {
-  background: rgba(26, 185, 232, 0.25);
-  border-color: rgba(26, 185, 232, 0.4);
+  background: rgba(54, 181, 242, 0.25);
+  border-color: rgba(54, 181, 242, 0.4);
   transform: translateY(-50%) scale(1.1);
 }
 
@@ -4223,7 +4228,7 @@ body.light-theme .ref-row-num {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(26, 185, 232, 0.08), transparent);
+  background: linear-gradient(135deg, rgba(54, 181, 242, 0.08), transparent);
   opacity: 0;
   transition: opacity 0.25s ease;
 }
@@ -4239,10 +4244,10 @@ body.light-theme .ref-row-num {
 .pf-gallery-group-btn:hover::before { opacity: 1; }
 
 .pf-gallery-group-btn.active {
-  background: rgba(26, 185, 232, 0.15);
+  background: rgba(54, 181, 242, 0.15);
   color: var(--primary-color);
-  border-color: rgba(26, 185, 232, 0.45);
-  box-shadow: 0 0 16px rgba(26, 185, 232, 0.2), inset 0 1px 0 rgba(26, 185, 232, 0.2);
+  border-color: rgba(54, 181, 242, 0.45);
+  box-shadow: 0 0 16px rgba(54, 181, 242, 0.2), inset 0 1px 0 rgba(54, 181, 242, 0.2);
   transform: translateY(-1px);
 }
 

@@ -72,3 +72,14 @@ package-lock.json
 # References JS (only used with references/ page)
 assets/js/references-data.js
 assets/js/references-shell.js
+# Local brand/design scratch work (not part of the site)
+/brand/
+/combos/
+/concepts/
+/glyph-refs/
+/planora/
+/thumbnails/
+/upload/
+/linkedin-banner.png
+/linkedin-profile-texts.md
+/review-board.png

@@ -316,6 +316,18 @@ document.addEventListener("keydown", (e) => {
 
 // ─── Portfolio Data & Logic ───
 const projectsData = {
+  "tedx": {
+    title: "TEDxAlkawmia — Event & Ticketing Platform",
+    category: ".NET Core",
+    award: "Team Lead · Active",
+    description: "Backend platform for TEDxAlkawmia event management and paid ticketing. I lead the backend team and built it on Clean Architecture (.NET 10) with CQRS/MediatR, JWT authentication with refresh-token rotation, Paymob payment integration secured with HMAC verification, and a GitHub Actions CI pipeline.",
+    thumbnail: "./assets/images/Projects/TEDx/1-hero.png",
+    defaultImage: "./assets/images/Projects/TEDx/1-hero.png",
+    images: ["./assets/images/Projects/TEDx/1-hero.png"],
+    tags: ["ASP.NET Core", "Clean Architecture", "CQRS / MediatR", "JWT", "Paymob", "SQL Server", "GitHub Actions"],
+    liveLink: "#",
+    githubLink: "#"
+  },
   "planora": {
     title: "Planora — Geotechnical Site Intelligence",
     category: ".NET Core + Angular",
@@ -360,7 +372,7 @@ const projectsData = {
       }
     ],
     tags: ["ASP.NET Core", "React", "SQL Server", "Clean Architecture", "JWT", "SignalR"],
-    liveLink: "https://shuryan-healthcare.netlify.app/",
+    liveLink: "https://shuryan.vercel.app/",
     githubLink: "https://github.com/ShurYan-Health-Care/ShurYan-Backend"
   },
   "ecommerce": {
@@ -876,7 +888,7 @@ function drawRatingChart(canvasId, ratingData) {
     grad.addColorStop(0, "rgba(2, 132, 199, 0.12)");
     grad.addColorStop(1, "rgba(2, 132, 199, 0)");
   } else {
-    grad.addColorStop(0, "rgba(26, 185, 232, 0.10)");
+    grad.addColorStop(0, "rgba(54, 181, 242, 0.10)");
     grad.addColorStop(1, "rgba(224, 184, 76, 0)");
   }
 
@@ -895,7 +907,7 @@ function drawRatingChart(canvasId, ratingData) {
 
   // Rating line
   ctx.beginPath();
-  ctx.strokeStyle = isLight ? "#0284c7" : "#1ab9e8";
+  ctx.strokeStyle = isLight ? "#0284c7" : "#36B5F2";
   ctx.lineWidth = 2.5;
   ctx.lineJoin = "round";
   ctx.lineCap = "round";
@@ -915,13 +927,13 @@ function drawRatingChart(canvasId, ratingData) {
     // Soft glow
     ctx.beginPath();
     ctx.arc(x, y, 7, 0, Math.PI * 2);
-    ctx.fillStyle = isLight ? "rgba(2, 132, 199, 0.15)" : "rgba(26, 185, 232, 0.08)";
+    ctx.fillStyle = isLight ? "rgba(2, 132, 199, 0.15)" : "rgba(54, 181, 242, 0.08)";
     ctx.fill();
 
     // Dot
     ctx.beginPath();
     ctx.arc(x, y, 3.5, 0, Math.PI * 2);
-    ctx.fillStyle = isLight ? "#0284c7" : "#1ab9e8";
+    ctx.fillStyle = isLight ? "#0284c7" : "#36B5F2";
     ctx.fill();
     ctx.strokeStyle = isLight ? "#ffffff" : "rgba(30, 30, 30, 0.9)";
     ctx.lineWidth = 1.8;
